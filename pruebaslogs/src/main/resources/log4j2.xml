@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--indico que es un archivo xml-->
+<Configuration status="WARN"> <!--indica que aqui se hace la configuracion del logger -->
+<!--estatus: WARN: sifnifica que si hay errores en la cofiguracion del log, este sera mostrado en consola-->
+    <Appenders><!--appenders: indica los destinos de los logs-->
+        <File name="infoFile" fileName="logs/application.log"> 
+        <!--name: nombre del appender, asi nos referimos a el en el resto del archivo-->
+        <!--fileName: nombre del archivo donde se guardaran los logs-->
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1} - %msg%n" />
+            <!--patternLayout: indica como se ve el log-->
+            <!--%d{yyyy-MM-dd HH:mm:ss}: indica la fecha y hora en formato-->
+            <!--%5p: inidca el nivel del log--> <!--%c{1}: indica el nombre de la clase del log-->
+            <!--%msg%n: indica el mensaje del log y un salto de linea-->
+            <Filters> <!--filters: filtros para los logs y niveles-->
+                <ThresholdFilter level="INFO" onMatch="ACCEPT" onMismatch="DENY"/>
+                <!--thresholdFilter: filtro de nivel-->
+                <!--level: nivel del log a aceptar-->
+                <!--onMatch: si el nivel del log es igual o superior al nivel del filtro, el log se acepta-->
+                <!--onMismatch: si el nivel del log es inferior al nivel del filtro, el log se rechaza-->
+            </Filters>
+        </File>  
+        <File name="ErrorFile" fileName="logs/error.log" >
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1} - %msg%n" />
+            <Filters>
+                <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+            </Filters>
+        </File>
+        <Console name="Console" target="SYSTEM_OUT"> <!--console: muestra los logs en console-->
+        <!--name: nomre del appender para utilizarlo en el archivo-->
+        <!--target: indica la salida de los logs-->
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1} - %msg%n" />
+        </Console>    
+    </Appenders>
+    <Loggers> <!--loggers: indica los loggers que se van a usar-->
+        <Root level="INFO"> <!--Root: indica el logger raiz-->
+            <!--level: indica el nivel de los logs a aceptar-->
+            <!--AppenderRef: indica los appenders que se van a usar-->
+            <AppenderRef ref="infoFile" />
+            <AppenderRef ref="ErrorFile" />
+            <AppenderRef ref="Console" />
+        </Root>
+    </Loggers>
+</Configuration>

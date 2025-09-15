@@ -1,0 +1,13 @@
+2025-09-15 01:09:24 INFO  PeliculaRepository - base de mondo db peliculas conectada
+2025-09-15 01:09:31 INFO  PeliculaServiceImpl - no hay peliculas registradas
+2025-09-15 01:10:03 INFO  PeliculaRepository - base de mondo db peliculas conectada
+2025-09-15 01:11:34 INFO  PeliculaRepository - base de mondo db peliculas conectada
+2025-09-15 01:15:42 INFO  PeliculaRepository - base de mondo db peliculas conectada
+2025-09-15 01:15:57 INFO  PeliculaServiceImpl - la pelicula ya se agrego correctamente
+2025-09-15 01:16:55 INFO  PeliculaServiceImpl - la pelicula ya se agrego correctamente
+2025-09-15 01:17:12 INFO  PeliculaServiceImpl - la pelicula ya se agrego correctamente
+2025-09-15 01:17:39 INFO  PeliculaServiceImpl - la pelicula ya se agrego correctamente
+2025-09-15 01:18:03 INFO  PeliculaServiceImpl - la pelicula ya se agrego correctamente
+2025-09-15 01:18:33 INFO  PeliculaController - la pelicula se encontro exitosamente
+2025-09-15 01:18:45 INFO  PeliculaServiceImpl - la pelicula se elimino correctamente
+2025-09-15 01:22:42 INFO  PeliculaRepository - base de mondo db peliculas conectada
